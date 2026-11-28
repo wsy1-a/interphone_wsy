@@ -1,0 +1,12 @@
+interphone_test\list.o: ..\Mid\FreeRtos\Source\list.c
+interphone_test\list.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stdlib.h
+interphone_test\list.o: ../Mid/FreeRtos/include/FreeRTOS.h
+interphone_test\list.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+interphone_test\list.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+interphone_test\list.o: ../Mid/FreeRtos/FreeRTOSConfig.h
+interphone_test\list.o: ../Mid/FreeRtos/include/projdefs.h
+interphone_test\list.o: ../Mid/FreeRtos/include/portable.h
+interphone_test\list.o: ../Mid/FreeRtos/include/deprecated_definitions.h
+interphone_test\list.o: ../Mid/FreeRtos/Portable/portmacro.h
+interphone_test\list.o: ../Mid/FreeRtos/include/mpu_wrappers.h
+interphone_test\list.o: ../Mid/FreeRtos/include/list.h

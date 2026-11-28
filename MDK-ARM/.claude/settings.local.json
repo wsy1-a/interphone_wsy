@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/Administrator/Desktop/interphone_test/APP/**)",
+      "Read(//c/Users/Administrator/Desktop/interphone_test/**)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Administrator\\Desktop\\interphone_test\\Int",
+      "c:\\Users\\Administrator\\Desktop\\interphone_test\\APP"
+    ]
+  }
+}

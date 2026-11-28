@@ -1,0 +1,15 @@
+interphone_test\queue.o: ..\Mid\FreeRtos\Source\queue.c
+interphone_test\queue.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stdlib.h
+interphone_test\queue.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\string.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/FreeRTOS.h
+interphone_test\queue.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+interphone_test\queue.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+interphone_test\queue.o: ../Mid/FreeRtos/FreeRTOSConfig.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/projdefs.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/portable.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/deprecated_definitions.h
+interphone_test\queue.o: ../Mid/FreeRtos/Portable/portmacro.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/mpu_wrappers.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/task.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/list.h
+interphone_test\queue.o: ../Mid/FreeRtos/include/queue.h

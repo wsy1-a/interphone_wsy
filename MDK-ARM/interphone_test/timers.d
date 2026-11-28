@@ -1,0 +1,15 @@
+interphone_test\timers.o: ..\Mid\FreeRtos\Source\timers.c
+interphone_test\timers.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stdlib.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/FreeRTOS.h
+interphone_test\timers.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+interphone_test\timers.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+interphone_test\timers.o: ../Mid/FreeRtos/FreeRTOSConfig.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/projdefs.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/portable.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/deprecated_definitions.h
+interphone_test\timers.o: ../Mid/FreeRtos/Portable/portmacro.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/mpu_wrappers.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/task.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/list.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/queue.h
+interphone_test\timers.o: ../Mid/FreeRtos/include/timers.h

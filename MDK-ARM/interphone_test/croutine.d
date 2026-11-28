@@ -1,0 +1,13 @@
+interphone_test\croutine.o: ..\Mid\FreeRtos\Source\croutine.c
+interphone_test\croutine.o: ../Mid/FreeRtos/include/FreeRTOS.h
+interphone_test\croutine.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stddef.h
+interphone_test\croutine.o: G:\stm32_keil\ARM\arm5_compiler\Bin\..\include\stdint.h
+interphone_test\croutine.o: ../Mid/FreeRtos/FreeRTOSConfig.h
+interphone_test\croutine.o: ../Mid/FreeRtos/include/projdefs.h
+interphone_test\croutine.o: ../Mid/FreeRtos/include/portable.h
+interphone_test\croutine.o: ../Mid/FreeRtos/include/deprecated_definitions.h
+interphone_test\croutine.o: ../Mid/FreeRtos/Portable/portmacro.h
+interphone_test\croutine.o: ../Mid/FreeRtos/include/mpu_wrappers.h
+interphone_test\croutine.o: ../Mid/FreeRtos/include/task.h
+interphone_test\croutine.o: ../Mid/FreeRtos/include/list.h
+interphone_test\croutine.o: ../Mid/FreeRtos/include/croutine.h
